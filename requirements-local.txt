@@ -1,0 +1,9 @@
+fireworks-ai[training]>=1.2.43
+transformers
+huggingface_hub
+httpx
+pillow
+numpy
+matplotlib
+playwright
+python-dotenv

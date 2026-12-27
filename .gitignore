@@ -1,0 +1,20 @@
+# Secrets and local environment
+.env
+.venv/
+venv/
+
+# Training outputs
+runs/
+veripaint_rl_runs/
+
+# Upstream reference clone (clone it yourself, see README)
+third_party/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
